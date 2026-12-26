@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Penang with a little one</title>
+<meta name="claude:search" content="A family travel itinerary website for five days in Penang, Malaysia, with a beach base in Batu Ferringhi and trips into George Town. Each day is a timeline of stops, Grab rides and meals with plain options for a small child, plus an if-plans-change box and notes on food nearby. Teal and terracotta shophouse colours. Also known as a trip planner, holiday itinerary or travel guide.">
+<meta name="description" content="A 5-day family itinerary for Penang with a young child: beach days in Batu Ferringhi, George Town murals and Chew Jetty, Entopia, Penang Hill, and kid-friendly food at every stop.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e6a64'/%3E%3Ccircle cx='42' cy='22' r='11' fill='%23ffc93c'/%3E%3Crect x='10' y='22' width='14' height='20' fill='%23a8482c'/%3E%3Crect x='24' y='17' width='12' height='25' fill='%23c45a3a'/%3E%3Cpath d='M0 44h64v20H0z' fill='%230a5450'/%3E%3Cpath d='M4 50q5-5 10 0t10 0 10 0 10 0 10 0 10 0' fill='none' stroke='%23dff0ec' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Penang with a little one">
+<meta property="og:description" content="A 5-day family itinerary: beach days, George Town murals, Penang Hill and kid-friendly food at every stop.">
+<meta property="og:image" content="thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e6a64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --ink:#1f2626; --muted:#5d6866; --line:#ddd9cf;
+  --sea:#0e6a64; --sea-soft:#dff0ec; --clay:#a8482c; --clay-soft:#f6e4dc;
+  --grab:#1f7a45; --grab-ink:#ffffff; --fly:#2d4f8c; --fly-ink:#ffffff;
+  --warn:#8a4a1c; --warn-soft:#f5e9dc;
+  --display:"Young Serif",Georgia,serif;
+  --body:"Figtree",system-ui,-apple-system,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]){
+  --bg:#111716; --surface:#18211f; --ink:#e4ebe8; --muted:#9caba7; --line:#2a3633;
+  --sea:#6cc8bd; --sea-soft:#17312d; --clay:#ec9a7d; --clay-soft:#36231c;
+  --grab:#2f9a5b; --grab-ink:#ffffff; --fly:#4a74bd; --fly-ink:#ffffff;
+  --warn:#eba678; --warn-soft:#33251a; color-scheme:dark}}
+:root[data-theme=dark]{
+  --bg:#111716; --surface:#18211f; --ink:#e4ebe8; --muted:#9caba7; --line:#2a3633;
+  --sea:#6cc8bd; --sea-soft:#17312d; --clay:#ec9a7d; --clay-soft:#36231c;
+  --grab:#2f9a5b; --grab-ink:#ffffff; --fly:#4a74bd; --fly-ink:#ffffff;
+  --warn:#eba678; --warn-soft:#33251a; color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:clip}
+.wrap{max-width:780px;margin:0 auto;padding-inline:20px;padding-block:40px 72px;display:grid;gap:40px}
+a{color:var(--sea)}
+a:focus-visible{outline:2px solid var(--sea);outline-offset:2px;border-radius:3px}
+h1,h2,h3{text-wrap:balance;margin:0}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(2rem,6vw,2.9rem);line-height:1.1}
+h2{font-family:var(--display);font-weight:400;font-size:1.5rem;line-height:1.25}
+h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700}
+p{margin:0}
+.top{display:grid;gap:14px}
+.eyebrow{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--clay);font-weight:700}
+.lede{color:var(--muted);max-width:60ch;font-size:1.05rem}
+.overview{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:18px}
+.loop{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-weight:600}
+.loop .via{font-weight:400;color:var(--muted);font-size:.85rem}
+.arrow{color:var(--muted)}
+.nights{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.night{background:var(--sea-soft);border-radius:10px;padding:10px 14px}
+.night b{display:block;color:var(--sea)}
+.night span{font-size:.9rem;color:var(--muted)}
+.daynav{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.daynav a{display:grid;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 12px;line-height:1.3;height:100%}
+.daynav a:hover{border-color:var(--sea)}
+.daynav small{color:var(--muted);font-size:.78rem}
+.daynav strong{font-size:.92rem}
+.note{font-size:.88rem;color:var(--muted)}
+.rt{display:inline-block;font-size:.78rem;font-weight:700;padding:1px 8px;border-radius:5px;line-height:1.6;white-space:nowrap}
+.rt.grab{background:var(--grab);color:var(--grab-ink)}
+.rt.fly{background:var(--fly);color:var(--fly-ink)}
+.day{display:grid;gap:16px;scroll-margin-top:16px}
+.dh{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+.dnum{width:58px;height:58px;border-radius:50%;background:var(--sea);color:var(--surface);display:grid;place-items:center;align-content:center;line-height:1}
+.dnum span{font-size:.62rem;text-transform:uppercase;letter-spacing:.1em}
+.dnum b{font-family:var(--display);font-weight:400;font-size:1.6rem}
+.dh > div{display:grid;gap:6px;min-width:0}
+.date{font-weight:700;color:var(--clay);font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+.meta{color:var(--muted);font-size:.9rem}
+.tl{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding-inline:18px;padding-block:6px}
+.stop,.leg{display:grid;grid-template-columns:3.6rem 1fr;gap:14px}
+.stop{padding-block:12px;border-top:1px solid var(--line)}
+.tl > .stop:first-child{border-top:0}
+.leg + .stop{border-top:0}
+.t{font-variant-numeric:tabular-nums;font-weight:700;color:var(--sea);padding-top:1px}
+.what{min-width:0;display:grid;gap:3px}
+.what b{font-weight:600}
+.what p{color:var(--muted);font-size:.93rem}
+.what .eat{font-size:.9rem;color:var(--ink);background:var(--clay-soft);border-radius:8px;padding:6px 10px;margin-top:4px}
+.what .eat strong{color:var(--clay)}
+.leg{padding-block:2px 6px;font-size:.82rem;color:var(--muted)}
+.leg span{grid-column:2;border-left:2px dashed var(--line);padding-left:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700;background:var(--clay-soft);color:var(--clay);padding:1px 8px;border-radius:999px;vertical-align:2px;margin-left:4px}
+.tag.book{background:var(--sea-soft);color:var(--sea)}
+.stop.opt .t{color:var(--clay)}
+.planb{background:var(--warn-soft);border-radius:12px;padding:14px 18px;display:grid;gap:8px}
+.planb h3{color:var(--warn)}
+.planb ul{margin:0;padding-left:1.1em;display:grid;gap:5px;font-size:.93rem}
+.planb li::marker{color:var(--warn)}
+.section{display:grid;gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;gap:10px}
+.card ul,.card ol{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:560px}
+th,td{text-align:left;padding:8px 10px;border-top:1px solid var(--line);vertical-align:top}
+th{font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);border-top:0}
+footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:480px){.wrap{padding-inline:16px}.tl{padding-inline:14px}.stop,.leg{grid-template-columns:3.1rem 1fr;gap:10px}.dnum{width:48px;height:48px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header class="top">
+  <p class="eyebrow">5 days, 4 nights · a family itinerary</p>
+  <h1>Penang with a little one</h1>
+  <p class="lede">A beach base in Batu Ferringhi with George Town trips for food, murals and the clan jetty, planned around a 4-year-old. Mornings are busy and afternoons are relaxed. Every restaurant has something plain for the kid and something interesting (not too spicy) for the grown-ups.</p>
+</header>
+
+<section class="overview" aria-label="Trip overview">
+  <div class="loop">
+    <span>Singapore</span><span class="arrow">→</span><span class="via">flight ~1½ hr</span><span class="arrow">→</span>
+    <span>Penang airport</span><span class="arrow">→</span><span class="via">Grab ~1 hr</span><span class="arrow">→</span>
+    <span>Batu Ferringhi</span><span class="arrow">⇄</span><span class="via">Grab ~35–40 min</span><span class="arrow">⇄</span><span>George Town</span>
+  </div>
+  <div class="nights">
+    <div class="night"><b>Where to stay</b><span>4 nights in a beachside apartment in Batu Ferringhi. Look for one with a pool, a kids' pool, a playground and direct beach access.</span></div>
+    <div class="night"><b>Getting there</b><span>An afternoon flight in on Sunday and a morning flight out on Thursday. The airport is at the far end of the island, about an hour by Grab.</span></div>
+  </div>
+  <ul class="daynav">
+    <li><a href="#day1"><small>Day 1 · Sunday</small><strong>Arrive at the beach</strong></a></li>
+    <li><a href="#day2"><small>Day 2 · Monday</small><strong>Murals, jetty &amp; roti canai</strong></a></li>
+    <li><a href="#day3"><small>Day 3 · Tuesday</small><strong>Butterflies &amp; Communal Table</strong></a></li>
+    <li><a href="#day4"><small>Day 4 · Wednesday</small><strong>Penang Hill &amp; Nyonya lunch</strong></a></li>
+    <li><a href="#day5"><small>Day 5 · Thursday</small><strong>Fly home</strong></a></li>
+    <li><a href="#extras"><small>Notes</small><strong>Bookings &amp; food nearby</strong></a></li>
+  </ul>
+  <p class="note">The days are set to fit opening days, so weekdays matter. All times are rough. <span class="rt grab">Grab</span> times assume normal traffic, and holiday traffic can be slower. Stops marked <span class="tag">Optional</span> are fillers. <span class="tag book">Book</span> means reserve ahead.</p>
+</section>
+
+<section class="day" id="day1">
+  <header class="dh">
+    <div class="dnum"><span>Day</span><b>1</b></div>
+    <div>
+      <p class="date">Sunday</p>
+      <h2>Fly in and settle at the beach</h2>
+      <p class="meta">Flight about 1½ hours · Grab about 1 hour · Night: Batu Ferringhi</p>
+    </div>
+  </header>
+  <ol class="tl">
+    <li class="stop"><span class="t">14:50</span><div class="what"><b>Fly from Singapore</b><p>An afternoon flight means a relaxed morning and lunch at home.</p></div></li>
+    <li class="leg"><span><span class="rt fly">Flight</span> ~1½ hr</span></li>
+    <li class="stop"><span class="t">16:30</span><div class="what"><b>Land at Penang International Airport</b><p>Book a Grab after immigration. Batu Ferringhi is at the opposite end of the island.</p></div></li>
+    <li class="leg"><span>~1 hr · <span class="rt grab">Grab</span></span></li>
+    <li class="stop"><span class="t">17:45</span><div class="what"><b>Check in at the apartment</b><p>Have a quick look at the kids' pool and playground.</p></div></li>
+    <li class="stop"><span class="t">18:30</span><div class="what"><b>Easy dinner close by</b><p>Pick from <a href="#nearby">Notes: near the apartment</a>. Easiest: LEÑA at Pizzeria in the Hard Rock Hotel, for pizza. Or Kafe Vsassy (open until 19:00) for plain roti canai. Then an early night.</p></div></li>
+  </ol>
+  <aside class="planb">
+    <h3>If plans change</h3>
+    <ul>
+      <li>Flight late: order dinner on GrabFood to the apartment.</li>
+      <li>Too tired to go out: buy snacks and breakfast for tomorrow at a convenience store on the way in.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="day" id="day2">
+  <header class="dh">
+    <div class="dnum"><span>Day</span><b>2</b></div>
+    <div>
+      <p class="date">Monday</p>
+      <h2>George Town morning: kopi, murals, Chew Jetty and a roti canai lunch</h2>
+      <p class="meta">Two Grab rides of about 40 min each · Afternoon at the pool · Night: Batu Ferringhi</p>
+    </div>
+  </header>
+  <ol class="tl">
+    <li class="stop"><span class="t">07:50</span><div class="what"><b>Leave the apartment</b></div></li>
+    <li class="leg"><span>~40 min · <span class="rt grab">Grab</span> to Lebuh Noordin</span></li>
+    <li class="stop"><span class="t">08:30</span><div class="what"><b>Breakfast at Kopi Peng Famous Aunty (Star Coffee)</b><p>A roadside stall at 146 Lebuh Noordin. The aunty hand-froths her iced kopi and draws latte art on it. Open 08:00–17:30, closed Thursdays.</p>
+      <p class="eat"><strong>Kid:</strong> butter-kaya toast and eggs from Bright Star coffee shop, right behind the stall. <strong>Grown-ups:</strong> iced kopi.</p></div></li>
+    <li class="leg"><span>~10 min · <span class="rt grab">Grab</span> to Armenian Street</span></li>
+    <li class="stop"><span class="t">09:15</span><div class="what"><b>Armenian Street murals</b><p>Start with Kids on a Bicycle at 49 Lebuh Armenian. It has a real bicycle to pose with, and it can get a queue, so go there first. Spot the bent steel-rod cartoons on the walls as you walk.</p></div></li>
+    <li class="stop opt"><span class="t">09:45</span><div class="what"><b>Boy on Motorbike, Lebuh Ah Quee <span class="tag">Optional</span></b><p>Another Zacharevic mural to pose with, a short walk away. Skip it if little legs are flagging.</p></div></li>
+    <li class="leg"><span>~10 min walk, or a short <span class="rt grab">Grab</span> to Weld Quay</span></li>
+    <li class="stop"><span class="t">10:30</span><div class="what"><b>Chew Jetty</b><p>A wooden stilt village over the water, free to visit. Look for the Children in a Boat mural nearby. People live here, so keep voices low. Stop for a coconut shake, and hold hands on the planks. About 1 hour.</p></div></li>
+    <li class="leg"><span>~5 min · <span class="rt grab">Grab</span> to Lebuh Campbell</span></li>
+    <li class="stop"><span class="t">12:00</span><div class="what"><b>Lunch at Hameediyah</b><p>Penang's oldest restaurant, serving Indian Muslim food since 1907, at 164A Lebuh Campbell. Open 10:30–22:00, closed Fridays. The air-conditioned room is up a steep staircase.</p>
+      <p class="eat"><strong>Kid:</strong> plain roti canai with any curry on the side, or plain biryani rice. <strong>Grown-ups:</strong> murtabak (stuffed roti) and biryani.</p></div></li>
+    <li class="leg"><span>~40 min · <span class="rt grab">Grab</span> back</span></li>
+    <li class="stop"><span class="t">14:00</span><div class="what"><b>Pool, kids' pool, playground and beach</b><p>A slow afternoon at the apartment.</p></div></li>
+    <li class="stop"><span class="t">18:30</span><div class="what"><b>Dinner at the food court by the night market</b><p>Long Beach Kopitiam is a hawker centre right by the market. It opens at 18:00, so eat first, before the market gets busy. Cash only.</p>
+      <p class="eat"><strong>Kid:</strong> plain roti canai, spring rolls, naan from the tandoori stall, or fried rice or chicken rice with no chilli ("tak mau pedas"). <strong>Grown-ups:</strong> prawn Hokkien mee, bak kut teh, tandoori, char koay teow.</p></div></li>
+    <li class="stop"><span class="t">19:15</span><div class="what"><b>Batu Ferringhi night market</b><p>Most stalls open around 19:00, and it gets busy from about 19:30. It runs until about 23:00 every night. The busiest stretch is between the Shangri-La Golden Sands and Parkroyal. There's a small fairground ride area for young kids, and stalls sell souvenirs, clothes and snacks. Bring small cash; there's no ATM at the market.</p></div></li>
+  </ol>
+  <aside class="planb">
+    <h3>If plans change</h3>
+    <ul>
+      <li>Rain: skip the jetty and stay around Armenian Street, under the covered five-foot ways in front of the shops.</li>
+      <li>Tired kid: keep only the bicycle mural and the jetty.</li>
+      <li>Hameediyah too busy: Passions of Kerala at New World Park, about 10 min by Grab, open daily for banana leaf rice. Kid: plain rice and papadoms. Ask for milder curries.</li>
+      <li>Auntie Gaik Lean's is closed on Mondays, so the Nyonya lunch is on Wednesday instead.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="day" id="day3">
+  <header class="dh">
+    <div class="dnum"><span>Day</span><b>3</b></div>
+    <div>
+      <p class="date">Tuesday</p>
+      <h2>Butterflies in the morning, Communal Table in the evening</h2>
+      <p class="meta">Entopia is about 10 min away · Evening Grab about 40 min each way · Night: Batu Ferringhi</p>
+    </div>
+  </header>
+  <ol class="tl">
+    <li class="stop"><span class="t">08:45</span><div class="what"><b>Leave the apartment</b></div></li>
+    <li class="leg"><span>~10 min · <span class="rt grab">Grab</span> to Teluk Bahang</span></li>
+    <li class="stop"><span class="t">09:00</span><div class="what"><b>Entopia butterfly park <span class="tag book">Book</span></b><p>Indoor butterfly garden with The Cocoon, a children's play and discovery area. Open 09:00–18:00. Non-Malaysian tickets are RM75 per adult and RM55 for children aged 4–12. Allow 2–3 hours.</p></div></li>
+    <li class="stop"><span class="t">11:45</span><div class="what"><b>Light lunch near the apartment</b><p>See <a href="#nearby">Notes: near the apartment</a>.</p></div></li>
+    <li class="stop"><span class="t">13:00</span><div class="what"><b>Pool and rest</b></div></li>
+    <li class="leg"><span>~40 min · <span class="rt grab">Grab</span> to Lebuh Presgrave</span></li>
+    <li class="stop"><span class="t">17:30</span><div class="what"><b>Dinner at Communal Table by Gēn <span class="tag book">Book</span></b><p>Michelin Bib Gourmand. A small à la carte menu of modern Peranakan and Malaysian sharing plates, at 68 Lebuh Presgrave. Ask for upstairs, where there's a proper table and a rattan high chair. Phone +60 12-578 3323.</p>
+      <p class="eat"><strong>Kid:</strong> the aged duck in a steamed bun, plain rice, homemade gelato. <strong>Grown-ups:</strong> share several plates from the menu.</p></div></li>
+    <li class="leg"><span>~40 min · <span class="rt grab">Grab</span> back (a good time for a car nap)</span></li>
+    <li class="stop"><span class="t">19:45</span><div class="what"><b>Back at the apartment</b></div></li>
+  </ol>
+  <aside class="planb">
+    <h3>If plans change</h3>
+    <ul>
+      <li>Want an extra plate? Heng Kee char koay teow is next door to Communal Table and open on Tuesday evenings.</li>
+      <li>Rain: Entopia is indoors, so the morning still works.</li>
+      <li>Rather have a beach morning? Use the <a href="#alt-tuesday">alternative Tuesday</a> in Notes: George Town in the morning, then the beach and pool in the afternoon.</li>
+      <li>Too tired for town tonight: have dinner near the apartment instead.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="day" id="day4">
+  <header class="dh">
+    <div class="dnum"><span>Day</span><b>4</b></div>
+    <div>
+      <p class="date">Wednesday</p>
+      <h2>Hawker breakfast, funicular up Penang Hill, Nyonya lunch, then the pool</h2>
+      <p class="meta">An early start to queue for lunch · Back by about 14:15 · Last full day · Night: Batu Ferringhi</p>
+    </div>
+  </header>
+  <ol class="tl">
+    <li class="stop"><span class="t">07:30</span><div class="what"><b>Leave the apartment</b></div></li>
+    <li class="leg"><span>~40 min · <span class="rt grab">Grab</span> to Beach Street</span></li>
+    <li class="stop"><span class="t">08:10</span><div class="what"><b>Breakfast at Sri Weld hawker centre</b><p>On Beach Street. The beef noodle stall is open on weekdays only.</p>
+      <p class="eat"><strong>Kid:</strong> beef koay teow soup from Kwang Beef Noodle, a clear broth close to pho. <strong>Grown-ups:</strong> Ali Nasi Lemak, with the sambal on the side.</p></div></li>
+    <li class="leg"><span>~25 min · <span class="rt grab">Grab</span> to the Penang Hill lower station, Air Itam</span></li>
+    <li class="stop"><span class="t">09:15</span><div class="what"><b>Funicular up Penang Hill</b><p>A steep little train ride up the hill that young kids love. It runs daily from early morning. Non-Malaysian return tickets are about RM30 per adult and RM15 per child aged 4–12. Queues can be long in holiday weeks, so consider Fast Lane tickets (about RM80 / RM40) or go early.</p></div></li>
+    <li class="stop"><span class="t">09:35</span><div class="what"><b>The Habitat</b><p>A rainforest park about a 5–7 min walk from the upper station, with the Langur Way canopy walk above the trees and views over the island. Paths are stroller-friendly. Open daily from 09:00. Tickets are separate from the funicular; no need to book. About 1¼ hours here, so do the Langur Way first.</p></div></li>
+    <li class="stop"><span class="t">10:50</span><div class="what"><b>Funicular back down</b><p>Be on the way down by about 10:50 to reach Auntie Gaik Lean's by 11:30.</p></div></li>
+    <li class="leg"><span>~25 min · <span class="rt grab">Grab</span> to Lebuh Bishop</span></li>
+    <li class="stop"><span class="t">11:30</span><div class="what"><b>Queue for lunch at Auntie Gaik Lean's Old School Eatery <span class="tag">Walk-in</span></b><p>Michelin-starred Peranakan cooking at 1 Lebuh Bishop. Bookings are only taken for groups of 4 or more, so smaller groups walk in. Small groups sit in a separate room with just six tables, so join the queue by about 11:30 for the 12:00 opening. Lunch runs 12:00–14:30, and it's closed on Mondays and Tuesdays.</p>
+      <p class="eat"><strong>Kid:</strong> white rice, cucur udang (prawn fritters), kiam chai ark (duck and salted vegetable soup). <strong>Grown-ups:</strong> pie tee, nasi ulam, curry kapitan. Gulai tumis is likely the spiciest.</p></div></li>
+    <li class="leg"><span>~40 min · <span class="rt grab">Grab</span> back</span></li>
+    <li class="stop"><span class="t">14:15</span><div class="what"><b>Pool, kids' pool and beach</b><p>A last slow afternoon. Pack while the kid plays.</p></div></li>
+    <li class="stop"><span class="t">18:00</span><div class="what"><b>Dinner near the apartment, early night</b><p>Pick from <a href="#nearby">Notes: near the apartment</a>. Book an early Grab to the airport tonight.</p></div></li>
+  </ol>
+  <aside class="planb">
+    <h3>If plans change</h3>
+    <ul>
+      <li>Rain or low cloud: skip Penang Hill and go to the Wonderfood Museum on Beach Street instead (open daily 09:00–18:00), a short walk from Sri Weld.</li>
+      <li>Tired kid: skip Penang Hill and head back straight after an early lunch.</li>
+      <li>Missed the first seating at Auntie Gaik Lean's: ChinaHouse at 153 Beach Street, a few minutes' walk away and open all day. Kid: sandwiches, pasta or cake. Grown-ups: chicken-and-mushroom pie or local dishes. Or Jawi House at 85 Armenian Street for biryani and laksa lemak, opens 11:00.</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="day" id="day5">
+  <header class="dh">
+    <div class="dnum"><span>Day</span><b>5</b></div>
+    <div>
+      <p class="date">Thursday</p>
+      <h2>Fly home</h2>
+      <p class="meta">Grab about 1 hour · Flight about 1½ hours</p>
+    </div>
+  </header>
+  <ol class="tl">
+    <li class="stop"><span class="t">07:00</span><div class="what"><b>Quick breakfast in the apartment</b><p>Bread and snacks bought the day before.</p></div></li>
+    <li class="stop"><span class="t">07:30</span><div class="what"><b>Check out and leave</b></div></li>
+    <li class="leg"><span>~1 hr · <span class="rt grab">Grab</span> to the airport</span></li>
+    <li class="stop"><span class="t">08:30</span><div class="what"><b>Penang International Airport</b><p>Two hours before a mid-morning flight.</p></div></li>
+    <li class="leg"><span><span class="rt fly">Flight</span> ~1½ hr</span></li>
+    <li class="stop"><span class="t">12:00</span><div class="what"><b>Back in Singapore</b></div></li>
+  </ol>
+</section>
+
+<section class="section" id="extras">
+  <h2>Notes</h2>
+
+  <div class="card">
+    <h3>Book ahead</h3>
+    <ul>
+      <li><b>Communal Table by Gēn</b>, an early table (17:30) · +60 12-578 3323. Ask for upstairs with a high chair.</li>
+      <li><b>Entopia</b> tickets online.</li>
+      <li><b>Auntie Gaik Lean's</b>: groups of 3 or fewer can't book. Walk in and queue by 11:30 for the 12:00 opening.</li>
+      <li><b>Grab to the airport</b>, booked the night before.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Food at a glance</h3>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Place</th><th>Kid</th><th>Grown-ups</th><th>Closed</th></tr></thead>
+        <tbody>
+          <tr><td>Communal Table by Gēn</td><td>Duck bun, rice, gelato</td><td>Modern Peranakan sharing plates</td><td>Weekday lunch (dinner only Mon–Fri)</td></tr>
+          <tr><td>Star Coffee + Bright Star</td><td>Kaya toast, eggs</td><td>Iced kopi</td><td>Thursdays</td></tr>
+          <tr><td>Sri Weld hawker centre</td><td>Beef koay teow soup</td><td>Nasi lemak, sambal on the side</td><td>Sundays; the soup stall weekends</td></tr>
+          <tr><td>Auntie Gaik Lean's</td><td>Rice, prawn fritters, duck soup</td><td>Pie tee, nasi ulam, curry kapitan</td><td>Mon–Tue</td></tr>
+          <tr><td>Hameediyah</td><td>Plain roti canai, plain biryani rice</td><td>Murtabak, biryani</td><td>Fridays</td></tr>
+          <tr><td>Passions of Kerala (backup)</td><td>Plain rice, papadoms</td><td>Banana leaf curries, asked mild</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">To order without chilli, say "no chilli" or "tak mau pedas".</p>
+  </div>
+
+  <div class="card">
+    <h3>Left out with a young child</h3>
+    <ul>
+      <li><b>Gēn</b>: a 2–3 hour tasting menu with no kids' menu.</li>
+      <li><b>Wine Not</b>, upstairs from Communal Table: open Wednesday to Sunday evenings only.</li>
+      <li><b>Farquhar's Bar</b>: dropped to keep Wednesday afternoon at the pool.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>If you need to cut things on the day</h3>
+    <p>Drop these first, in this order: Boy on Motorbike → The Habitat (just ride the funicular) → Tuesday evening in town.</p>
+  </div>
+
+  <div class="card" id="alt-tuesday">
+    <h3>Alternative Tuesday: George Town morning, beach afternoon</h3>
+    <p class="note">Swap this in for Entopia. Dinner at Communal Table then means a second trip into town, so you may prefer dinner near the apartment.</p>
+    <ol class="tl">
+      <li class="stop"><span class="t">09:00</span><div class="what"><b>Leave the apartment</b></div></li>
+      <li class="leg"><span>~40 min · <span class="rt grab">Grab</span> to Beach Street</span></li>
+      <li class="stop"><span class="t">10:00</span><div class="what"><b>Wonderfood Museum</b><p>Giant, realistic models of Malaysian dishes at 49 Lebuh Pantai. Fun for a little foodie, and air-conditioned. Open daily 09:00–18:00. RM30 adults, RM20 children aged 3–12. Allow 1–1½ hours.</p></div></li>
+      <li class="stop"><span class="t">11:30</span><div class="what"><b>Lunch at Sri Weld hawker centre</b><p>A short walk along Beach Street.</p>
+        <p class="eat"><strong>Kid:</strong> beef koay teow soup from Kwang Beef Noodle (weekdays only). <strong>Grown-ups:</strong> Ali Nasi Lemak, with the sambal on the side.</p></div></li>
+      <li class="leg"><span>~40 min · <span class="rt grab">Grab</span> back</span></li>
+      <li class="stop"><span class="t">13:30</span><div class="what"><b>Beach and kids' pool</b></div></li>
+      <li class="stop"><span class="t">17:30</span><div class="what"><b>Dinner</b><p>Communal Table as in the main plan (Grab at about 16:45), or near the apartment.</p></div></li>
+    </ol>
+  </div>
+
+  <div class="card" id="nearby">
+    <h3>Near the apartment: breakfast</h3>
+    <p class="note">Around the middle of the Batu Ferringhi beach strip, near the Hard Rock Hotel.</p>
+    <ul>
+      <li><b>Kafe Vsassy</b> · daily 07:00–19:00. Roti canai, thosai and white coffee. <span class="note">Kid: plain roti canai.</span></li>
+      <li><b>Ferringhi Coffee Garden</b> · morning to afternoon (check Maps). A Western garden café: big breakfast on sourdough, croissants, French toast, eggs Benedict, proper coffee. <span class="note">Kid: toast or a croissant.</span></li>
+      <li><b>Tian Tian Kopitiam</b>, Jalan Sungai Emas · until about 15:30. Chinese coffee shop with chicken rice, wonton mee, curry mee and char koay teow. <span class="note">Kid: chicken rice.</span></li>
+      <li><b>Garden Café, Golden Sands Resort</b> · breakfast 07:00–11:00. A hotel restaurant with familiar food and air-con. A safe fallback.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Near the apartment: lunch and dinner</h3>
+    <ul>
+      <li><b>Long Beach Kopitiam</b> · opens 18:00. Hawker stalls by the night market, cheap and quick: Chinese, Indian, Japanese and seafood. Cash only. <span class="note">Kid: plain roti canai, spring rolls, naan, fried rice or chicken rice.</span></li>
+      <li><b>Ferringhi Garden Restaurant</b> · opens about 16:30. Lantern-lit garden with seafood, steaks and local dishes. Book a table. <span class="note">Kid: chicken chop or fried rice.</span></li>
+      <li><b>Garden Café, Golden Sands Resort</b> · all-day menu 11:00–22:00, buffet dinner Thu–Sat. Easy with kids.</li>
+      <li><b>LEÑA at Pizzeria, Hard Rock Hotel</b> · daily 11:00–22:00. Wood-fired Mediterranean sharing plates and pizza. <span class="note">Kid: pizza. An easy first-night pick.</span></li>
+      <li><b>Living Room Cafe Bar &amp; Gallery</b>, 43-C Jalan Batu Ferringhi · dinner from about 18:45, closed Wednesdays. Small local café known for beef rendang and Nyonya laksa. <span class="note">Kid: Hainanese chicken chop or satay chicken.</span></li>
+      <li><b>Andrew's Kampung</b>, Eden Parade, opposite Golden Sands · 12:00–22:00, closed Tuesdays. Long-running home-style Penang restaurant; book ahead (04-881 1688). <span class="note">Kid: rice and simple dishes.</span></li>
+    </ul>
+  </div>
+</section>
+
+<footer>Opening hours and prices were checked in December 2026 and change around holidays, especially at hawker stalls. Check Google Maps on the morning you go.</footer>
+</main>
+</body>
+</html>
